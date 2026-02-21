@@ -1,0 +1,218 @@
+/* 
+
+col1-
+col2-
+col3-
+col4- 
+
+*/
+*{
+  margin:0;
+  padding:0;
+}
+.body{
+  height: 400%;
+  padding: 0%;
+}
+/* ------------------box 1--------------- */
+.box1{
+  background-color: black;
+  text-align: center;
+}
+.box1 h1{
+  color: aliceblue;
+}
+.box1 h2{
+  color:aqua;
+}
+.box1 p{
+  color:aliceblue;
+}
+.box1 p2{
+  color:rgb(56, 162, 255);
+}
+.box1 a{
+  color:chartreuse;
+}
+.box1 .btn{
+  background-color: aliceblue;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box1 .btn1{
+  background-color: aqua;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box1 .btn2{
+  background-color: rgb(60, 255, 57);
+  color:rgb(60, 255, 57);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+.box1 .btn3{
+  background-color: rgb(226, 255, 255);
+  color: rgb(226, 255, 255);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+/* ------------------box 2--------------- */
+.box2{
+  background-color: aliceblue;
+  text-align: center;
+}
+.box2 h1{
+  color: black;
+}
+.box2 h2{
+  color:aqua;
+}
+.box2 p{
+  color:black;
+}
+.box2 p2{
+  color:rgb(56, 162, 255);
+}
+.box2 a{
+  color:chartreuse;
+}
+.box2 .btn{
+  background-color: black;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  color: aliceblue;
+  width:200px;
+}
+.box2 .btn1{
+  background-color: aqua;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box2 .btn2{
+  background-color: rgb(60, 255, 57);
+  color:rgb(60, 255, 57);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+.box2 .btn3{
+  background-color: black;
+  color: black;
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+/* ------------------box 3--------------- */
+.box3{
+  background-color: black;
+  text-align: center;
+}
+.box3 h1{
+  color: aliceblue;
+}
+.box3 h2{
+  color:aqua;
+}
+.box3 p{
+  color:aliceblue;
+}
+.box3 p2{
+  color:rgb(56, 162, 255);
+}
+.box3 a{
+  color:chartreuse;
+}
+.box3 .btn{
+  background-color: aliceblue;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box3 .btn1{
+  background-color: aqua;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box3 .btn2{
+  background-color: rgb(60, 255, 57);
+  color:rgb(60, 255, 57);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+.box3 .btn3{
+  background-color: rgb(226, 255, 255);
+  color: rgb(226, 255, 255);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+/* ------------------box 4--------------- */
+.box4{
+  background-color: aliceblue;
+  text-align: center;
+}
+.box4 h1{
+  color: black;
+}
+.box4 h2{
+  color:aqua;
+}
+.box4 p{
+  color:black;
+}
+.box4 p2{
+  color:rgb(56, 162, 255);
+}
+.box4 a{
+  color:chartreuse;
+}
+.box4 .btn{
+  background-color: black;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  color: aliceblue;
+  width:200px;
+}
+.box4 .btn1{
+  background-color: aqua;
+  border: none;
+  border-radius: 0;
+  height: 50px;
+  width:200px;
+}
+.box4 .btn2{
+  background-color: rgb(60, 255, 57);
+  color:rgb(60, 255, 57);
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
+.box4 .btn3{
+  background-color: black;
+  color: black;
+  border: none;
+  border-radius: 100px;
+  height: 200px;
+  width:200px;
+}
